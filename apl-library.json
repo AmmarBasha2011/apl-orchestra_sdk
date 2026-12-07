@@ -1,0 +1,20 @@
+{
+  "name": "orchestra_sdk",
+  "package": "orchestra-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة orchestra_sdk — مكتبة orchestra_sdk للغة APL للغة APL",
+  "description": "مكتبة orchestra_sdk للغة APL. كلمات عربية للغة APL تلف حزمة orchestra_sdk.",
+  "entry": "orchestra_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "orchestra-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "orchestra_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-orchestra_sdk"
+}
